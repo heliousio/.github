@@ -10,7 +10,10 @@ https://api.helious.io/mcp
 
 ## Start here
 
-- [helious-mcp](https://github.com/heliousio/helious-mcp): connect your assistant, the 27 tools, example prompts
+- [helious-mcp](https://github.com/heliousio/helious-mcp): connect your assistant, the 28 tools, example prompts, or run it locally with `npx -y helious-mcp` or `uvx helious-mcp`
+- [helious-python](https://github.com/heliousio/helious-python) and [helious-typescript](https://github.com/heliousio/helious-typescript): `pip install helious`, `npm install helious-api`
+- [cookbook](https://github.com/heliousio/cookbook): seven runnable examples, one per thing people build
+- [skills](https://github.com/heliousio/skills): how to read the data, as skills any coding agent installs with `npx skills add heliousio/skills`
 - [API reference](https://helious.io/developers/): REST endpoints, authentication, plans
 - [Ask Helious](https://helious.io/ask): ask a question about rates, auctions or a print and get a sourced answer
 - [helious.io](https://helious.io): the terminal
